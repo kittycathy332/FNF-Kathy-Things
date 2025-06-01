@@ -2,27 +2,31 @@
 我还不知道该写啥呢...
 Blue Archive！
 Blue Archive...的日文名是啥来着...?
-究极缝合怪...
-一开始还打算添加Spine支持来着，但是PEM的haxe包限制了这一点...
+一开始还打算添加Spine支持来着，但是PEM的haxe包限制了这一点\n我也不会改相关的东西......\n——kittycathy233
 Psych Engine用腻了？为啥不去试试NovaFlare Engine跟JS Engine呢...\n不要问怎么不推荐去用SB Engine呢，字如其名（主观来讲）\n——kittycathy233
-草尼玛PE v1.0.4，我还得给你修bug...
-这是一条仅在中文语言下才会出现的的tip
-你知道吗，"KittyCathy"在几年前的昵称为"MZDM"
-你知道吗，FNF:Psych Engine Mobile的github库于2025.5.12删除了
+草尼玛PE v1.0.4，我还得给你修bug......\n——kittycathy233
+这是一条仅在中文语言下才会出现的的tip哦~
+你知道吗，"KittyCathy"的旧昵称为"MZDM"
+你知道吗，FNF:Psych Engine Mobile的github库于2025.5.12删除了:(
 我是奶龙！\n我才是奶龙！
-打工是不可能打工的，这辈子都不可能打工的
+打工是不可能打工的，这辈子都不可能打工的\n.jpg
 我把大专院校当哥们，牠把我当出生对待，当峨眉山猴子耍\n牠吗了个b的...
 你这辈子就是让总力战害了.jpg
 邦邦卡邦～
 给木，给木的压力大～
 觉得低端机打谱卡顿？\n关掉Combo Stacking和CPU Strums之后再试试呢？
 此改版引擎的灵感来自OS Engine
-此改版引擎的创作动力来自NovaFlare Engine  \n的作者
+此改版引擎的主要创作动力来自NovaFlare Engine   \n的作者
 别看啦，这没啥好看的
-国外真的没有人玩Phigros吗
+我不会玩Phigros\n——kittycathy233
 咕咕咕...
-翻译翻译\n什么，叫，惊喜！
-爱玩FNF的小朋友你们好啊，我系....
-爱玩DNB的小朋友们你们好啊，我...\n...建议，去玩JS Engine吧...
-好朋友，对，好朋友！
+翻译翻译\n什么叫惊喜
+爱玩FNF的小朋友你们好啊，我是（）....
+爱玩DNB的小朋友们你们好啊，我...\n...建议你们去玩JS Engine...\n——kittycathy233
+好朋友，对，要做一辈子的好朋友！\n(/≧▽≦)/~┴┴ 
 在想要不要给tips添加图片显示支持...
+瓦尼瓦尼......
+喵喵喵？
+温馨提醒：你知道你在用什么fnf二创引擎\n所以请不要在PE社区里谈论与其无关的东西哦~\n——kittycathy233
+.\n\n\n\n\n\n\n\n\n\n我叠了10个换行哦～\n——啥必kittycathy233
+tips：此界面的tips于2025.6.1更新\n应该没人能刷到这条tip\n——kittycathy233
