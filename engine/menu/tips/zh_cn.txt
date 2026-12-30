@@ -1,34 +1,45 @@
-@beihu235/北狐，我真的好喜欢你啊!\n为了你，我要()
+NovaFlare Engine，我真的好喜欢你啊!\n为了你，我要()
 我还不知道该写啥呢...
 Blue Archive！
-Blue Archive...的日文名是啥来着...?
-一开始还打算添加Spine支持来着，但是PEM的haxe包限制了这一点\n我也不会改相关的东西......\n——kittycathy233
-Psych Engine用腻了？为啥不去试试NovaFlare Engine跟JS Engine呢...\n不要问怎么不推荐去用SB Engine呢，字如其名（主观来讲）\n——kittycathy233
-神了PEM v1.0.4，我还得给你去把没改完的bug修了......\n——kittycathy332
-这是一条仅在中文语言下才会出现的的tip哦~
+Blue Archive...?
+打算添加Spine支持来着，\n——kittycathy332
+总觉得Psych Engine卡卡的？也许并不是你的问题...\nNovaFlare Engine 跟 JS Engine 或许能让你的设备得到"重生"般的体验）
+哇这个引擎bug好多啊...\nKittyCathy怎么这么坏啊（恼）
+这是一条仅在中文语言下才会出现的的tip哦~\n嘻嘻
 你知道吗，"KittyCathy"的旧昵称为"MZDM"
-你知道吗，FNF:Psych Engine Mobile的github库于2025.5.12删除了:(
-我是奶龙！\n我才是奶龙！
+你可能不知道，有一个FNF:Psych Engine Mobile的github仓库于2025.5.12删除了:(
 打工是不可能打工的，这辈子都不可能打工的\n.jpg
 你这辈子就是让总力战害了.jpg
-邦邦卡邦～
 给木，给木的压力大～
-觉得低端机打谱卡顿？\n关掉Combo Stacking和CPU Strums之后再试试呢？
-热知识：此改版引擎最初是致敬OS Engine的产物
-热知识：此改版引擎最初向着Blue Archive玩家（？）
+觉得低端机打谱卡顿？\n关掉Combo Stacking和CPU Strums有奇效！
+你也许不知道，此改版引擎致敬OS Engine
+你也许不知道，此改版引擎最初向着Blue Archive玩家（？）
 此改版引擎的主要创作动力来自NovaFlare Engine \n的作者
 别看啦，这没啥好看的
 我不会玩音游，真的\n——kittycathy233
 咕咕咕...
 翻译翻译\n什么叫惊喜
-爱玩FNF的小朋友你们好啊，我是（）....
-爱玩DNB的小朋友们你们好啊，我...\n...建议你们去玩JS Engine...\n——kittycathy233
+爱玩FNF的小朋友你们好啊，我是牢喵...\n——kittycathy332
+爱玩 SPAMCHART 的小朋友们你们好啊，我...\n...建议你们去玩 JS(HRK) Engine...\n——kittycathy233
 好朋友，对，要做一辈子的好朋友！\n(/≧▽≦)/~┴┴ 
 在想要不要给tips添加图片显示支持...
 瓦尼瓦尼
 喵喵喵？
 ·\n\n\n\n\n\n\n\n\n\n我叠了10个换行哦～\n——kittycathy332
 波呀 ~ 波呀 ~ 金咕呀 ~
-tips：此界面的tips于2025.8.9更新\n不过我相信应该没人能刷到这条tip嘿嘿\n——kittycathy332
-KittyCathy，简称Kathy.\n《Kathy Engine》，简称KYE.\n——kittycathy332
-热知识：Kathy Engine v1.1.x并不会过多修改Psych的底层代码\n因此绝大多数模组都可以直接在KYE上运行\n——kittycathy332
+tips：此界面的tips于2026.12.30更新\n不过我相信应该没人能刷到这条tip嘿嘿\n——kittycathy332
+KittyCathy，简称Kathy.\n《Kathy Engine》，又简称KYE.\n——kittycathy332
+按理来说，Kathy Engine v1.1.x并不会过多修改Psych的底层代码\n因此，大多数Psych模组可以直接在KYE上游玩\n——kittycathy332
+哇你看到ai"大人"写的tip了吗，超酷的对吧?\n对了，我才不会告诉你它是由豆包生成的\n——kittycathy332
+音符不会消失，它只是变成了你的 miss。
+卡顿不一定是手机不行，也可能是脚本在开派对。
+这个功能明明在我电脑上是好的。
+注释往往是在给未来的自己留线索。
+重开前：最后一把。重开后：天怎么亮了。
+耳机一戴，谁都不爱；连击一断，当场破防。
+今天的目标是 FC，实际结果是 F 都快没了。
+谱师的恶意，往往藏在看似简单的间歇里。
+BotPlay 很稳，但它不会在 miss 后假装什么都没发生。
+改判定前先备份，不然会获得一次深刻的版本管理教育。
+判定线为什么很稳定？因为它很有底线。
+今天也辛苦了，哪怕只进步了一点点。
