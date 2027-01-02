@@ -1,0 +1,21 @@
+{
+  "id": "spine",
+  "name": "Spine 角色",
+  "version": "1.0.0",
+  "author": "Tencent Hunyuan Hy",
+  "description": "在舞台中加载并显示 Spine 角色。复用引擎 SpineAssetTools 跨版本解析与 PMA 修复，编辑器与 PlayState 共用同一份资源与变换。",
+  "base": "square",
+  "fields": [
+    {"key": "atlas",     "label": "Atlas 路径 (相对模组)", "type": "string", "default": ""},
+    {"key": "skeleton",  "label": "Skeleton 路径 (相对模组)", "type": "string", "default": ""},
+    {"key": "anim",      "label": "默认动画 (留空自动选 Idle)", "type": "string", "default": ""},
+    {"key": "skin",      "label": "皮肤 (可选)", "type": "string", "default": ""},
+    {"key": "charScale", "label": "角色缩放", "type": "float", "default": 1.0},
+    {"key": "offsetX",   "label": "偏移 X", "type": "float", "default": 0},
+    {"key": "offsetY",   "label": "偏移 Y", "type": "float", "default": 0},
+    {"key": "boxW",      "label": "命中区宽", "type": "int", "default": 160},
+    {"key": "boxH",      "label": "命中区高", "type": "int", "default": 260}
+  ],
+  "hooks": ["onCreate", "onUpdate", "onPropsChanged", "onDestroy"],
+  "assets": []
+}

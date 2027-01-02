@@ -1,0 +1,15 @@
+{
+  "id": "gif",
+  "name": "GIF 动图",
+  "version": "1.0.0",
+  "author": "Tencent Hunyuan Hy",
+  "description": "在舞台中显示 GIF 动图。Windows 编辑器内添加后弹出文件选择窗口，选中后自动复制到当前模组 images/gifs/ 并把相对路径写入 props.gif。",
+  "base": "square",
+  "fields": [
+    {"key": "gif", "label": "GIF 路径 (相对模组)", "type": "string", "default": ""},
+    {"key": "playing", "label": "播放动画", "type": "bool", "default": true},
+    {"key": "speed", "label": "播放速度", "type": "float", "default": 1.0, "min": 0.05, "max": 10}
+  ],
+  "hooks": ["onCreate", "onUpdate", "onPropsChanged", "onDestroy"],
+  "assets": []
+}
